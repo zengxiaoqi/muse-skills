@@ -41,8 +41,8 @@
 
 ```bash
 git clone <本仓库地址>
-cp -r claude-skills-cloud-monitor-ai-feed/multi-cloud-host-monitor ~/workspace/custom-skills/
-cp -r claude-skills-cloud-monitor-ai-feed/ai-news-freebies-feed ~/workspace/custom-skills/
+cp -r muse-skills/multi-cloud-host-monitor ~/workspace/custom-skills/
+cp -r muse-skills/ai-news-freebies-feed ~/workspace/custom-skills/
 ```
 
 之后在对话里让 Muse「用多云主机监控 skill 帮我接入我的云账号」或「按 AI 动态福利 skill 建一条信息流」即可。
