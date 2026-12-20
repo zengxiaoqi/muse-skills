@@ -1,0 +1,5 @@
+name: multi_cloud_host_monitor
+title: Multi-Cloud Host Monitor
+description: Monitor hosts across many cloud providers and accounts (Altare, InstaBox, Kaggle, Colab, AWS, Simular and manual sources) with a resident read-only collector that serves one unified JSON snapshot to a display panel, with metered billing APIs cached daily so monitoring never burns money itself. Use when building or operating a multi-cloud, multi-account host monitoring panel.
+category: Work and knowledge
+include_in_prompt: true

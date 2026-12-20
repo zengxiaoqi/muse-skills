@@ -1,0 +1,30 @@
+# 真实凭据与本地配置（模板 *.example.* 不排除）
+accounts.json
+collector.env
+*.env
+!*.example.env
+!collector.env.example
+.env
+.env.*
+!*.example
+*.key
+*.pem
+*secret*
+*token*
+!*example*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# 采集器运行时缓存（成本缓存等）
+.aws-cost-cache*.json
+*-cache.json
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/

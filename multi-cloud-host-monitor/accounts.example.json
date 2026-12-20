@@ -1,0 +1,64 @@
+[
+  {
+    "id": "local-1",
+    "provider": "local",
+    "alias": "采集器所在主机（示例）",
+    "instanceName": "your-collector-host",
+    "instanceId": "self",
+    "spec": "<填写规格，如 2核4G>"
+  },
+  {
+    "id": "altare-1",
+    "provider": "altare",
+    "alias": "Altare 账号1（示例）",
+    "token": "YOUR_ALTARE_TEAM_API_TOKEN"
+  },
+  {
+    "id": "instabox-1",
+    "provider": "instabox",
+    "alias": "InstaBox 账号1（示例）",
+    "apiKey": "YOUR_INSTABOX_READONLY_API_KEY"
+  },
+  {
+    "id": "kaggle-1",
+    "provider": "kaggle",
+    "alias": "Kaggle 账号1（示例）",
+    "username": "YOUR_KAGGLE_USERNAME",
+    "apiKey": "YOUR_KAGGLE_API_KEY"
+  },
+  {
+    "id": "colab-1",
+    "provider": "colab",
+    "alias": "Colab 账号1（示例）",
+    "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+    "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET",
+    "refreshToken": "YOUR_GOOGLE_OAUTH_REFRESH_TOKEN"
+  },
+  {
+    "id": "aws-1",
+    "provider": "aws",
+    "alias": "AWS 账号1（示例）",
+    "accessKeyId": "YOUR_AWS_READONLY_ACCESS_KEY_ID",
+    "secretAccessKey": "YOUR_AWS_READONLY_SECRET_ACCESS_KEY",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "id": "manual-1",
+    "provider": "manual",
+    "alias": "手动记录账号（示例）",
+    "manualInstances": [
+      {
+        "id": "example-box",
+        "name": "example-box",
+        "status": "sleeping",
+        "spec": "<填写规格>",
+        "quota": "<填写额度说明>",
+        "expiresAt": "YYYY-MM-DD",
+        "consoleUrl": "https://example.com/console",
+        "note": "手动记录，非实时；请标注最后核对日期"
+      }
+    ]
+  }
+]

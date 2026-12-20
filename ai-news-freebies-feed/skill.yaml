@@ -1,0 +1,5 @@
+name: ai_news_freebies_feed
+title: AI News and Freebies Feed
+description: Build a daily AI news and freebies feed with tiered sources, prescreen scoring, same-event clustering and dedup, source dates on every card, deterministic catalog channels as fallback, and one-click dispatch to an agent with chat receipts and claim guardrails that stop at verification codes, card binding and payment. Use when building or refreshing an AI news, free-tier deals or free cloud host feed.
+category: Work and knowledge
+include_in_prompt: true
