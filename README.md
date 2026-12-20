@@ -1,4 +1,4 @@
-# Claude Skills：多云主机监控 + AI 动态福利信息流
+# Muse Skills：多云主机监控 + AI 动态福利信息流
 
 两个从真实日常使用中沉淀出来的可复用 Skill（给 Muse / AI Agent 的方法论 + 可运行模板），解决两个具体问题：
 
