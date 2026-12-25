@@ -1,0 +1,5 @@
+name: agent_operations_board
+title: Agent Operations Board
+description: Build and operate an agent operations board that shows which agent each task is assigned to (Muse / Capy / freecode / the user), what step it is on, and each agent's remaining quota, with tap-to-dispatch execution, chat receipts, in-place refresh, overlay scroll containment, and cross-chat sync. Use when building a multi-agent task board or dispatching work to hosted coding agents.
+category: Work and knowledge
+include_in_prompt: true

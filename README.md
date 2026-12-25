@@ -1,14 +1,16 @@
-# Muse Skills：多云主机监控 + AI 动态福利信息流
+# Muse Skills：多云主机监控 + AI 动态福利信息流 + Agent 作战看板
 
-两个从真实日常使用中沉淀出来的可复用 Skill（给 Muse / AI Agent 的方法论 + 可运行模板），解决两个具体问题：
+三个从真实日常使用中沉淀出来的可复用 Skill（给 Muse / AI Agent 的方法论 + 可运行模板），解决三个具体问题：
 
 1. **主机散落在各个云、各个账号，记不住谁在哪、到期没、还活着没。**
 2. **AI 新闻和免费福利天天刷，但要么不新、要么重复、要么领不到，还没人帮你跟进。**
+3. **任务分给多个 AI Agent 后看不见谁在做、做到哪一步、额度还剩多少，手工建的任务还不真执行。**
 
 | Skill | 一句话 | 目录 |
 |---|---|---|
 | 多云主机监控 | 常驻采集器轮询各家只读 API 汇总成统一快照，面板只负责展示；账单类计费 API 落盘缓存，监控不自己烧钱 | [`multi-cloud-host-monitor/`](multi-cloud-host-monitor/) |
 | AI 动态与羊毛福利 | 信源分级 + 打分聚簇去重 + 来源日期上卡 + 一键派单领取/研究，带回执与领取护栏 | [`ai-news-freebies-feed/`](ai-news-freebies-feed/) |
+| Agent 作战看板 | 任务分给谁、进行到哪一步、各 Agent 剩余额度一屏看清；看板上直接派单执行，手工建的任务默认真跑，回执回对话 | [`agent-operations-board/`](agent-operations-board/) |
 
 ## Skill 一：多云主机监控（multi-cloud-host-monitor）
 
@@ -35,6 +37,20 @@
 
 目录内含：`SKILL.md`（方法论）、`README.md`、`templates/`（信源分级、评分去重、派单护栏、条目结构、刷新清单模板）、`skill.yaml`。本 skill 是方法论与模板，不含现成前后端实现。
 
+## Skill 三：Agent 作战看板（agent-operations-board）
+
+一个人指挥多个 AI Agent（Muse 指挥审查、Capy/freecode 托管执行、用户本人也是执行者）时的作战面：图标化 Agent 卡带剩余额度环（百分比统一剩余口径），任务按等你处理/进行中/待派发/已完成分区，每条带当前步骤和时间线。
+
+踩过的坑都写进了规则里：
+
+- 手工新建任务只记一条不执行 —— 默认「创建并立即执行」，派单带回执回对话，防重复点。
+- 进行中/待派发一直不动 —— 状态必须诚实，有真实动作才标进行中，卡住标等你处理并写明等什么；派发是主 Agent 的事。
+- 数据刷新整页重刷、弹窗滚动串到背景、手机上任务列横滑藏到屏幕外 —— 原地 diff 刷新、弹窗滚动隔离、手机竖排全宽，逐个给了修法和验证方法。
+- 其他会话的任务不进看板 —— 全会话常设同步规则 + 周期对账。
+- Capy/freecode 托管实务：API 派单、Dock 隔离账号、每日额度路线、密钥只进安全存储、产物审查后交付。
+
+目录内含：`SKILL.md`（方法论）、`README.md`、`skill.yaml`。本 skill 是方法论，看板本体按其数据模型与动作清单用全栈空间/应用搭建。
+
 ## 安装方法
 
 ### 方式 A：装进 Muse 技能目录
@@ -43,6 +59,7 @@
 git clone <本仓库地址>
 cp -r muse-skills/multi-cloud-host-monitor ~/workspace/custom-skills/
 cp -r muse-skills/ai-news-freebies-feed ~/workspace/custom-skills/
+cp -r muse-skills/agent-operations-board ~/workspace/custom-skills/
 ```
 
 之后在对话里让 Muse「用多云主机监控 skill 帮我接入我的云账号」或「按 AI 动态福利 skill 建一条信息流」即可。
